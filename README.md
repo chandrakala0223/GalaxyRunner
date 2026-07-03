@@ -1,50 +1,174 @@
-# Welcome to your Expo app 👋
+# 🚀 Space Escape Runner
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A modern 2D space survival game built using **React Native**, **Expo**, and **React Native for Web**.
 
-## Get started
+🌐 **Live Demo:** https://galaxy-runner-lake.vercel.app
 
-1. Install dependencies
+---
 
-   ```bash
-   npm install
-   ```
+## 📖 Overview
 
-2. Start the app
+Space Escape Runner is a fast-paced arcade game where players control a spaceship, dodge falling asteroids, and survive as long as possible while achieving the highest score.
 
-   ```bash
-   npx expo start
-   ```
+The game is built with a **single `index.tsx` file** using React Native and Expo, making it beginner-friendly while demonstrating game development concepts.
 
-In the output, you'll find options to open the app in a
+---
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## ✨ Features
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+- 🚀 Spaceship built using React Native Views
+- ☄️ Falling asteroid obstacles
+- 🎮 Left & Right movement controls
+- 💥 Collision detection
+- 🏆 Current Score
+- 🥇 High Score (AsyncStorage)
+- 🔄 Restart Game
+- 🎨 Modern Space UI
+- 📱 Android Support
+- 🍎 iOS Support
+- 🌐 Web Support
+- ⚡ Expo SDK 54 Compatible
 
-## Get a fresh project
+---
 
-When you're ready, run:
+## 🛠 Tech Stack
 
-```bash
-npm run reset-project
+- React Native
+- Expo
+- Expo Router
+- TypeScript
+- React Native Web
+- AsyncStorage
+- Vercel
+
+---
+
+## 📂 Project Structure
+
+```text
+GalaxyRunner/
+│
+├── app/
+│   └── (tabs)/
+│       └── index.tsx
+│
+├── assets/
+├── package.json
+├── app.json
+└── tsconfig.json
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+---
 
-## Learn more
+## 🚀 Getting Started
 
-To learn more about developing your project with Expo, look at the following resources:
+### Clone the repository
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+```bash
+git clone https://github.com/YOUR_USERNAME/GalaxyRunner.git
+```
 
-## Join the community
+### Navigate into the project
 
-Join our community of developers creating universal apps.
+```bash
+cd GalaxyRunner
+```
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+### Install dependencies
+
+```bash
+npm install
+```
+
+### Run the Expo development server
+
+```bash
+npx expo start
+```
+
+### Run on Web
+
+```bash
+npm run web
+```
+
+---
+
+## 🌍 Live Website
+
+https://galaxy-runner-lake.vercel.app
+
+---
+
+## 📸 Screenshots
+
+> Add screenshots here after capturing your game.
+
+Example:
+
+```
+assets/screenshots/home.png
+
+assets/screenshots/gameplay.png
+
+assets/screenshots/gameover.png
+```
+
+---
+
+## 🎯 Future Improvements
+
+- ❤️ Lives System
+- ☄️ Multiple Asteroids
+- ⭐ Power-ups
+- 💰 Coin Collection
+- 🎵 Background Music
+- 🔊 Sound Effects
+- 🌌 Animated Galaxy Background
+- 🏪 Shop System
+- 🎖 Achievements
+- 📊 Statistics
+- ☁️ Firebase Leaderboard
+
+---
+
+## 📚 Learning Outcomes
+
+This project helped me learn:
+
+- React Native Fundamentals
+- Expo Development
+- React Hooks
+- State Management
+- Collision Detection
+- Game Loops
+- AsyncStorage
+- Responsive UI
+- React Native for Web
+- Deployment using Vercel
+
+---
+
+## 👨‍💻 Author
+
+**Chandrakala E**
+
+B.Tech – Artificial Intelligence & Machine Learning
+
+CMR College of Engineering & Technology
+
+GitHub: https://github.com/YOUR_USERNAME
+
+LinkedIn: https://linkedin.com/in/YOUR_LINKEDIN
+
+---
+
+## ⭐ Support
+
+If you like this project, consider giving it a ⭐ on GitHub.
+
+---
+
+## 📄 License
+
+This project is licensed under the MIT License.
